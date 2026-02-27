@@ -1,0 +1,20 @@
+[project]
+name = "survey-visualizer-backend"
+version = "0.1.0"
+description = "Survey Visualizer FastAPI backend"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.117.0",
+    "uvicorn>=0.35.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "python-multipart>=0.0.9",
+    "pydantic>=2.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
